@@ -19,13 +19,13 @@
 
 ### Who am I?
 
-I'm George Moses Azuoru, aka [@PlayzAe](https://github.com/PlayzAe). 21, software enthusiast, professional overthinker and occasional D1 larper.
+I'm Moses, aka [@PlayzAe](https://github.com/PlayzAe). 21, software enthusiast, professional overthinker and occasional D1 larper.
 
 I build things, break things, reverse-engineer things and occasionally question whether I actually know how to code.
 
 AI helps me a fuck ton. I'm not going to pretend otherwise. Still learning, still shipping, still figuring shit out.
 
-I also co-run [Emberfig](https://emberfig.com/) with Adeboye Oluwatimileyin. We build privacy-first consumer apps because apparently basic functionality shouldn't cost $20/month.
+I also co-run [Emberfig](https://emberfig.com/) with Freddy. We build privacy-first consumer apps because apparently basic functionality shouldn't cost $20/month.
 
 ---
 
