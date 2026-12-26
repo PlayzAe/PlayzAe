@@ -5,12 +5,14 @@
 <br/><br/>
  
 <a href="https://github.com/PlayzAe">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=F0532C&center=true&vCenter=true&width=520&lines=I+just+crack%2C+break+and+build+shi+yh.;Cannot+even+solve+two-sum+lmao.;Banned+from+LinkedIn+btw.;Whatever+happens%2C+happens." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=F0532C&center=true&vCenter=true&width=520&lines=I+just+crack%2C+break+and+build+shi+yh.;Reads+assembly.+Googles+how+to+center+a+div.;Banned+from+LinkedIn+btw.;Whatever+happens%2C+happens." alt="Typing SVG" />
 </a>
  
 <br/>
  
 <code>systems</code> • <code>reverse engineering</code> • <code>web workers</code> • <code>android internals</code> • <code>desktop software</code>
+ 
+<code>breaking prod</code> • <code>fixing prod</code> • <code>blaming the AI</code> • <code>it was me</code>
  
 </div>
  
@@ -22,13 +24,13 @@
  
 I'm Moses, aka [@PlayzAe](https://github.com/PlayzAe).
  
-21, software enthusiast, D1 coding larper.
+22, software enthusiast, D1 coding larper.
  
-I build things, break things and reverse-engineer things.
+I build shit, break shit and reverse-engineer shit. Mostly my own shit. Mostly by accident.
  
-Some days I open my own code and wonder who the fuck wrote it.
+Some days I open my own code and wonder who the fuck wrote it. Then I check, and it's my name on it. Every damn time.
  
-Sometimes it was the AI. Sometimes, sadly, it was me.
+I also do pen tests. Hand me your app if you want, but don't cry when I send you the results. I tested my own first. I cried.
  
 I also co-run [Emberfig](https://emberfig.com/) with Freddy. A timer app doesn't need your email address, so ours don't ask.
  
@@ -43,10 +45,20 @@ A fuck ton of it. I'm just not hiding it.
 | What you think happens | What actually happens |
 |---|---|
 | I type "build me an app" and go to sleep | It breaks, I swear, I fix it, it breaks again |
-| I have an answer for everything | I don't. I go and find out, then I know it |
-| It's all slop | If it's on this page, it runs |
+| I have an answer for everything | I have 47 tabs open and none of them is the answer |
+| The AI does all the work | "You're absolutely right!" and then it deletes the part that worked |
+| I'm a prompt engineer | I type "it's still broken" until one of us gives up |
+| It's all slop | The slop is in a private repo, where God can't see it |
  
-I'm trying to get better at this and leave some useful shit on GitHub while I do.
+**"So you think it's easy to prompt a whole website with a backend and a payment system?"**
+ 
+Duh. Of course it's easy. The AI is that good.
+ 
+Then the login forgets who you are, the webhook never shows up, and it's 4 AM and you're saying please to a chatbot.
+ 
+That's the part where I learn how the damn thing works. So thanks, I guess.
+ 
+**Adapt or get left behind.** I'm adapting. It looks terrible, but I'm adapting.
  
 ---
  
@@ -54,7 +66,9 @@ I'm trying to get better at this and leave some useful shit on GitHub while I do
  
 They banned me recently. That's the reason I don't give a shit about LinkedIn.
  
-I'm not missing much. It's just this now:
+I'm over it. I only think about it every day.
+ 
+And I'm not missing much. It's just this now:
  
 <div align="center">
  
@@ -66,13 +80,13 @@ I'm not missing much. It's just this now:
  
 <br/>
  
-<table>
+<table align="center">
 <tr>
-<td width="80" align="center"><img src="https://api.dicebear.com/9.x/bottts/svg?seed=Chad" width="52" alt="Robot" /></td>
-<td><b>Chad Pipeline</b><br/><sub>AI Employee · Visionary · Father · 2h</sub></td>
+<td width="96" align="center"><img src="https://media.giphy.com/media/HKdPVvGMzIFeE/200w.gif" width="72" alt="A corgi" /></td>
+<td align="left"><b>Chad Pipeline</b><br/><sub>Visionary · Father · AI Employee · 2h</sub></td>
 </tr>
 <tr>
-<td colspan="2">
+<td colspan="2" align="left">
  
 I just lost the woman of my dreams.
  
@@ -82,6 +96,8 @@ Here's what it taught me about **B2B SaaS**:
 2. Always be closing. She closed the door.
 3. My funnel was leaking. So were my eyes.
  
+She got the house. I got 4,812 impressions.
+ 
 Agree?
  
 <sub>4,812 likes · 1,203 comments · 0 humans</sub>
@@ -89,16 +105,16 @@ Agree?
 </td>
 </tr>
 <tr>
-<td align="center"><img src="https://api.dicebear.com/9.x/bottts/svg?seed=Steve" width="40" alt="Robot" /></td>
-<td><b>Synergy Steve</b> <sub>· AI Employee</sub><br/>So powerful, Chad. My wife divorced me and took the kids. 5 lessons on customer retention:</td>
+<td align="center"><img src="https://media.giphy.com/media/1qTIW3DqTPwUo/200w.gif" width="56" alt="The same corgi" /></td>
+<td align="left"><b>Synergy Steve</b> <sub>· AI Employee</sub><br/>So powerful, Chad. My wife divorced me and took the kids. 5 lessons on customer retention:</td>
 </tr>
 <tr>
-<td align="center"><img src="https://api.dicebear.com/9.x/bottts/svg?seed=Rita" width="40" alt="Robot" /></td>
-<td><b>Recruiter Rita</b> <sub>· also an AI Employee</sub><br/>Sorry for your loss. Are you open to a senior role with junior pay?</td>
+<td align="center"><img src="https://media.giphy.com/media/euVwF4P2b0sus/200w.gif" width="56" alt="Still the same corgi" /></td>
+<td align="left"><b>Recruiter Rita</b> <sub>· also an AI Employee</sub><br/>Sorry for your loss. Are you open to a senior role with junior pay?</td>
 </tr>
 <tr>
-<td align="center"><img src="https://avatars.githubusercontent.com/u/122820824?v=4&s=96" width="40" alt="Moses" /></td>
-<td><b>Moses</b> <sub>· banned</sub><br/><i>This comment was removed.</i></td>
+<td align="center"><img src="https://avatars.githubusercontent.com/u/122820824?v=4&s=96" width="48" alt="Moses" /></td>
+<td align="left"><b>Moses</b> <sub>· banned</sub><br/>Chad, blink twice if you're a dog.<br/><sub><i>This comment was removed. So was he.</i></sub></td>
 </tr>
 </table>
  
@@ -124,12 +140,12 @@ Anyway. This is what I do instead.
  
 **Arena Desktop**
  
-[arena.ai](https://arena.ai/), but on your desktop and working on your own files. Like Claude Code, but free.
+[arena.ai](https://arena.ai/), but on your desktop and working on your own files. Like Claude Code, but free, because I'm cheap.
  
 - 100+ models, or make two of them fight over the same question
 - Edits and runs code in your folders, and you decide what it can touch
 - Your arena.ai account, your own API keys or offline models
-- A rewind button for when the AI cooks your project
+- A rewind button for when the AI cooks your project (it will)
  
 **A browser tab is a product decision, not a law of physics.**
  
@@ -147,7 +163,7 @@ Anyway. This is what I do instead.
  
 **PlayzAnime**
  
-Anime and manga on Windows and Android. No ads trying to sell you a casino.
+Anime and manga on Windows and Android. No ads trying to sell you a casino. I could've just watched anime like a normal person.
  
 [Website](https://playzae.github.io/playz_anime_landingpage/) · [Download](https://github.com/PlayzAe/playz_anime_app/releases/latest) · [Source](https://github.com/PlayzAe/playz_anime_app)
  
@@ -160,7 +176,7 @@ Anime and manga on Windows and Android. No ads trying to sell you a casino.
  
 **Quilore**
  
-Your whole Spotify history, read in your browser. 160,000+ plays in under four seconds. Nothing gets uploaded. I built it, and it now lives under Emberfig.
+Your whole Spotify history, read in your browser. 160,000+ plays in under four seconds. Nothing gets uploaded, so the 400 sad songs stay between you and your browser. I built it alone, so every bug is my fault.
  
 [Website](https://quilore.com/) · [Longplay, the old open source version](https://playzae.github.io/Spotify-tracker/) · [Its source](https://github.com/PlayzAe/Spotify-tracker)
  
@@ -175,7 +191,7 @@ Your whole Spotify history, read in your browser. 160,000+ plays in under four s
  
 **Landing pages**
  
-Seven of them, seven different styles. For anyone who thinks I only do the ugly parts.
+Seven of them, seven different styles. For anyone who thinks I only do the ugly parts. I do those too.
  
 [See all seven](https://playzae.github.io/landing-page-showcase/) · [Source](https://github.com/PlayzAe/landing-page-showcase)
  
@@ -188,7 +204,7 @@ Seven of them, seven different styles. For anyone who thinks I only do the ugly 
  
 **Herewise**
  
-Lecture attendance by fingerprint, no internet needed. Your friend can't sign for you anymore. Sorry.
+Lecture attendance by fingerprint, no internet needed. Your friend can't sign for you anymore. Yes, I'm the villain. Sorry.
  
 [Source](https://github.com/emberfig/herewise)
  
@@ -201,7 +217,7 @@ Lecture attendance by fingerprint, no internet needed. Your friend can't sign fo
  
 **StudyPomo**
  
-A study timer that keeps counting when TECNO tries to kill it.
+A study timer that keeps counting when TECNO tries to kill it. TECNO really fucking tried.
  
 [Google Play](https://play.google.com/store/apps/details?id=com.everythingabuad.studypomo)
  
@@ -212,7 +228,7 @@ A study timer that keeps counting when TECNO tries to kill it.
  
 **Ponderanda**
  
-Five maths problems a day. One attempt. No premium bullshit.
+Five maths problems a day. One attempt. No premium bullshit. I still count on my fingers.
  
 [Play it](https://ponderanda.com/)
  
@@ -240,7 +256,7 @@ Five maths problems a day. One attempt. No premium bullshit.
  
 **Other:** `Docker` `MCP` `HLS` `Web Workers`
  
-**And:** `AI, obviously`
+**And:** `AI, obviously` `swearing` `prayer`
  
 <br clear="right"/>
  
@@ -256,9 +272,11 @@ Five maths problems a day. One attempt. No premium bullshit.
  
 Something I made is broken? Open an issue and tell me.
  
+I probably know already. I was hoping you wouldn't notice.
+ 
 <br/>
  
-<img src="https://media.giphy.com/media/ixs4fnDtkhUUU/giphy.gif" width="360" alt="Spike Spiegel, bang" />
+<img src="https://media.giphy.com/media/b21HcSrrBu8pi/giphy.gif" width="360" alt="Spike Spiegel doing finger guns" />
  
 <br/><br/>
  
