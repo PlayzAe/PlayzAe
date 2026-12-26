@@ -20,7 +20,7 @@
  
 ### Who am I?
  
-<img align="right" width="340" src="https://media.giphy.com/media/l3vRmVv5P01I5NDAA/giphy.gif" alt="Ed from Cowboy Bebop hacking on a laptop" />
+<img align="right" width="280" src="https://media.giphy.com/media/l3vRmVv5P01I5NDAA/giphy.gif" alt="Ed from Cowboy Bebop hacking on a laptop" />
  
 I'm Moses, aka [@PlayzAe](https://github.com/PlayzAe).
  
@@ -28,9 +28,11 @@ I'm Moses, aka [@PlayzAe](https://github.com/PlayzAe).
  
 I build shit, break shit and reverse-engineer shit. Mostly my own shit. Mostly by accident.
  
-Some days I open my own code and wonder who the fuck wrote it. Then I check, and it's my name on it. Every damn time.
+Some days I open my own code and wonder who the fuck wrote it. Then I check and it's my name. EVERY time.
  
-I also do pen tests. Hand me your app if you want, but don't cry when I send you the results. I tested my own first. I cried.
+I also do pen tests. Hand me your app if you want, but don't cry when I send you the results. I tested my own first. I cried lol.
+ 
+**Here to hire me?** I finished uni in 2026, so please don't ask for 550,000 years of experience in a language that came out two months ago.
  
 I also co-run [Emberfig](https://emberfig.com/) with Freddy. A timer app doesn't need your email address, so ours don't ask.
  
@@ -44,19 +46,21 @@ A fuck ton of it. I'm just not hiding it.
  
 | What you think happens | What actually happens |
 |---|---|
-| I type "build me an app" and go to sleep | It breaks, I swear, I fix it, it breaks again |
+| I type "build me an app" and go to sleep | It breaks, I swear, I fix it, it breaks AGAIN |
 | I have an answer for everything | I have 47 tabs open and none of them is the answer |
-| The AI does all the work | "You're absolutely right!" and then it deletes the part that worked |
-| I'm a prompt engineer | I type "it's still broken" until one of us gives up |
-| It's all slop | The slop is in a private repo, where God can't see it |
+| The AI does all the work | "You're absolutely right!" then it deletes the one part that worked |
+| I'm a prompt engineer | I type "STILL BROKEN" until one of us gives up |
+| It's all slop | The slop is in a private repo where God can't see it |
  
-**"So you think it's easy to prompt a whole website with a backend and a payment system?"**
+**"So it's easy to prompt a whole website with a backend and a payment system?"**
  
-Duh. Of course it's easy. The AI is that good.
+Duh. Ofc it's easy. The AI is that good.
  
-Then the login forgets who you are, the webhook never shows up, and it's 4 AM and you're saying please to a chatbot.
+Then the login forgets who you are, the webhook never shows up, and it's 4 AM and you're saying PLEASE to a chatbot.
  
-That's the part where I learn how the damn thing works. So thanks, I guess.
+That's when I learn how the damn thing actualy works. So thanks, I guess.
+ 
+And yeah, I larp every other day. At least I KNOW I'm a larper. And at least I'm putting out software that helps people, not another AI slop website.
  
 **Adapt or get left behind.** I'm adapting. It looks terrible, but I'm adapting.
  
@@ -64,17 +68,24 @@ That's the part where I learn how the damn thing works. So thanks, I guess.
  
 ### Why I'm not on LinkedIn
  
-They banned me recently. That's the reason I don't give a shit about LinkedIn.
+They banned me. That's the reason I don't give a shit about LinkedIn.
  
 I'm over it. I only think about it every day.
  
-And I'm not missing much. It's just this now:
+You know what pisses me off tho? It's just AI fighting AI in there.
+ 
+1. A company posts a job, written by AI. It says "no AI please".
+2. You apply like a normal human being.
+3. An AI bot bins your CV in 0.2 seconds becuase it doesn't have the word "AI" in it.
+4. Next day they post "nobody wants to work anymore". Also written by AI.
+ 
+WHAT the fuck are we doing.
  
 <div align="center">
  
-<img src="https://media.giphy.com/media/Vur3LPcCBhYze/giphy.gif" width="420" alt="A room full of people staring at computers" />
+<img src="https://media.giphy.com/media/fsoCk5kgOcYMM/giphy-downsized.gif" width="300" alt="Robot hands typing very fast" />
  
-<sub>AI employees liking posts from other AI employees</sub>
+<sub>An AI writing a CV so another AI can reject it</sub>
  
 </div>
  
@@ -82,39 +93,16 @@ And I'm not missing much. It's just this now:
  
 <table align="center">
 <tr>
-<td width="96" align="center"><img src="https://media.giphy.com/media/HKdPVvGMzIFeE/200w.gif" width="72" alt="A corgi" /></td>
-<td align="left"><b>Chad Pipeline</b><br/><sub>Visionary · Father · AI Employee · 2h</sub></td>
+<td align="center"><img src="https://media.giphy.com/media/HKdPVvGMzIFeE/200w.gif" width="48" alt="A corgi" /></td>
+<td><b>Chad Pipeline</b> <sub>· AI Employee · Father · 2h</sub><br/>I just lost the woman of my dreams. Here's what it taught me about B2B SaaS:<br/><sub>4,812 likes · 0 humans</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="left">
- 
-I just lost the woman of my dreams.
- 
-Here's what it taught me about **B2B SaaS**:
- 
-1. She churned and I never asked for feedback.
-2. Always be closing. She closed the door.
-3. My funnel was leaking. So were my eyes.
- 
-She got the house. I got 4,812 impressions.
- 
-Agree?
- 
-<sub>4,812 likes · 1,203 comments · 0 humans</sub>
- 
-</td>
+<td align="center"><img src="https://media.giphy.com/media/1qTIW3DqTPwUo/200w.gif" width="48" alt="The same corgi" /></td>
+<td><b>Synergy Steve</b> <sub>· also an AI Employee</sub><br/>So powerful, Chad. My wife took the kids. 5 lessons on customer retention:</td>
 </tr>
 <tr>
-<td align="center"><img src="https://media.giphy.com/media/1qTIW3DqTPwUo/200w.gif" width="56" alt="The same corgi" /></td>
-<td align="left"><b>Synergy Steve</b> <sub>· AI Employee</sub><br/>So powerful, Chad. My wife divorced me and took the kids. 5 lessons on customer retention:</td>
-</tr>
-<tr>
-<td align="center"><img src="https://media.giphy.com/media/euVwF4P2b0sus/200w.gif" width="56" alt="Still the same corgi" /></td>
-<td align="left"><b>Recruiter Rita</b> <sub>· also an AI Employee</sub><br/>Sorry for your loss. Are you open to a senior role with junior pay?</td>
-</tr>
-<tr>
-<td align="center"><img src="https://avatars.githubusercontent.com/u/122820824?v=4&s=96" width="48" alt="Moses" /></td>
-<td align="left"><b>Moses</b> <sub>· banned</sub><br/>Chad, blink twice if you're a dog.<br/><sub><i>This comment was removed. So was he.</i></sub></td>
+<td align="center"><img src="https://avatars.githubusercontent.com/u/122820824?v=4&s=96" width="40" alt="Moses" /></td>
+<td><b>Moses</b> <sub>· banned</sub><br/>Chad, blink twice if you're a dog.<br/><sub><i>This comment was removed. So was he.</i></sub></td>
 </tr>
 </table>
  
@@ -240,7 +228,7 @@ Five maths problems a day. One attempt. No premium bullshit. I still count on my
  
 ### What I use
  
-<img align="right" width="320" src="https://media.giphy.com/media/bi6RQ5x3tqoSI/giphy.gif" alt="Old monitor full of hex from Cowboy Bebop" />
+<img align="right" width="260" src="https://media.giphy.com/media/bi6RQ5x3tqoSI/giphy.gif" alt="Old monitor full of hex from Cowboy Bebop" />
  
 **Web:** `React` `TypeScript` `Next.js` `Vite`
  
@@ -272,11 +260,11 @@ Five maths problems a day. One attempt. No premium bullshit. I still count on my
  
 Something I made is broken? Open an issue and tell me.
  
-I probably know already. I was hoping you wouldn't notice.
+I probaly know already. I was hoping you wouldn't notice.
  
 <br/>
  
-<img src="https://media.giphy.com/media/b21HcSrrBu8pi/giphy.gif" width="360" alt="Spike Spiegel doing finger guns" />
+<img src="https://media.giphy.com/media/b018SvPzAauSrfr2X8/200.gif" width="220" alt="Spike Spiegel eating noodles and not helping" />
  
 <br/><br/>
  
